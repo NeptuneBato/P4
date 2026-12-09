@@ -25,4 +25,12 @@ footer .navbar .nav-link:hover {
     color: lightgray !important;
 }
 
+
+#gnomeImage {
+	transform: scale(0.5);
+    cursor: pointer;
+	margin-left: -230px;
+}
+
+
 /*DEVELOPER Joseph Adubato, IS117-001, Fall 2026*/
