@@ -1,0 +1,28 @@
+:root {
+	--redColor: #ED1C24;
+}
+
+header {
+	background-color: var(--redColor);
+}
+
+
+header .navbar {
+	background-color: var(--redColor) !important;
+}
+
+footer .navbar {
+	background-color: var(--redColor) !important;
+}
+
+header .navbar .nav-link,
+footer .navbar .nav-link {
+    color: white !important;
+}
+
+header .navbar .nav-link:hover,
+footer .navbar .nav-link:hover {
+    color: lightgray !important;
+}
+
+/*DEVELOPER Joseph Adubato, IS117-001, Fall 2026*/
